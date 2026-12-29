@@ -1,6 +1,6 @@
 import { createContext, useContext, useState } from "react";
 
-export const API_URL = "https://jse-scout-api.jse-scout-api.lopeztheodore041.workers.dev";
+export const API_URL = "https://jse-scout-api.lopeztheodore041.workers.dev";
 const AuthContext = createContext(null);
 
 export function AuthProvider({ children }) {
