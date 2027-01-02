@@ -134,6 +134,14 @@ export default function App() {
             <span className="text-[10px] px-2 py-0.5 rounded border border-emerald-500/40 text-emerald-400">
               LIVE
             </span>
+            <a
+              href="/jse-scout-focus.html"
+              className="ml-2 inline-flex items-center gap-1.5 px-3 py-1.5 rounded border border-[#B8FF00]/60 bg-[#B8FF00]/10 text-[11px] font-bold text-[#B8FF00] hover:bg-[#B8FF00]/20 transition"
+              title="Open JSE SCOUT Focus Studio"
+            >
+              <ExternalLink className="w-3.5 h-3.5" />
+              Focus Studio
+            </a>
           </div>
           <span className="text-[11px] text-emerald-500/70 hidden sm:block">
             topwhomatter/jse-tracker
